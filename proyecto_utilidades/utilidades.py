@@ -2,10 +2,10 @@ from datetime import datetime, timedelta
 from calendar import monthrange
 import re
 
-def fecha_semana_despues (fecha_str):
-  """Devuelve la fecha correspondiente a siete días después."""
-  fecha = datetime.striptime(fecha_str, "%Y-%M-%D").date()
-  return (fecha + timedelta(days=7)).isoformat()
+def fecha_semana_despues(fecha_str):
+    """Devuelve la fecha correspondiente a siete días después."""
+    fecha = datetime.strptime(fecha_str, "%Y-%m-%d").date()
+    return(fecha + timedelta(days=7)).isoformat()
 
 def fecha_mes_antes(fecha_str):
     """Devuelve la fecha de un mes antes, ajustando el día si es necesario."""
